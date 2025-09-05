@@ -1,5 +1,7 @@
 import TypewriterText from "./TypewriterText";
 
+import Generated_Image_September_05__2025___6_03PM from "@assets/Generated Image September 05, 2025 - 6_03PM.jpeg";
+
 const Hero = () => {
   const scrollToContact = () => {
     const element = document.getElementById('contact');
@@ -17,9 +19,9 @@ const Hero = () => {
       <div className="max-w-4xl mx-auto text-center">
         <div className="mb-8">
           <img 
-            src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=400" 
+            src={Generated_Image_September_05__2025___6_03PM} 
             alt="Riya Ghoshal - Professional headshot" 
-            className="w-32 h-32 rounded-full mx-auto object-cover border-4 border-primary/20"
+            className="w-32 h-32 rounded-full mx-auto object-cover border-4 border-primary/20 ml-[300px] mr-[300px]"
             data-testid="profile-image"
           />
         </div>
