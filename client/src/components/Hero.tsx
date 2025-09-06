@@ -3,15 +3,8 @@ import TypewriterText from "./TypewriterText";
 import Generated_Image_September_05__2025___6_03PM from "@assets/Generated Image September 05, 2025 - 6_03PM.jpeg";
 
 const Hero = () => {
-  const scrollToContact = () => {
-    const element = document.getElementById('contact');
-    if (element) {
-      const offsetTop = element.offsetTop - 80;
-      window.scrollTo({
-        top: offsetTop,
-        behavior: 'smooth'
-      });
-    }
+  const openCalendly = () => {
+    window.open('https://calendly.com/riya-ghoshal', '_blank');
   };
 
   return (
@@ -41,7 +34,7 @@ const Hero = () => {
         </div>
         
         <button 
-          onClick={scrollToContact}
+          onClick={openCalendly}
           className="btn-primary inline-block px-10 py-4 rounded-lg text-primary-foreground font-semibold text-lg hover:scale-105 transform transition-all duration-300 shadow-lg glow-effect"
           data-testid="cta-audit-call"
         >

@@ -2,15 +2,8 @@ import FadeInSection from "./FadeInSection";
 import { Mail, TrendingUp, Users, BarChart3 } from "lucide-react";
 
 const Services = () => {
-  const scrollToContact = () => {
-    const element = document.getElementById('contact');
-    if (element) {
-      const offsetTop = element.offsetTop - 80;
-      window.scrollTo({
-        top: offsetTop,
-        behavior: 'smooth'
-      });
-    }
+  const openCalendly = () => {
+    window.open('https://calendly.com/riya-ghoshal', '_blank');
   };
 
   const services = [
@@ -64,7 +57,7 @@ const Services = () => {
           </div>
           <div className="text-center mt-12">
             <button 
-              onClick={scrollToContact}
+              onClick={openCalendly}
               className="btn-primary inline-block px-10 py-4 rounded-lg text-primary-foreground font-semibold text-lg hover:scale-105 transform transition-all duration-300 shadow-lg"
               data-testid="cta-consultation"
             >
