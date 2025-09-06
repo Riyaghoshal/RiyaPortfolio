@@ -68,7 +68,7 @@ const Portfolio = () => {
                   [Your written testimonial will go here - Replace this text with your client's testimonial]
                 </p>
                 <div className="border-t border-border pt-4">
-                  <h4 className="font-semibold text-card-foreground">[Client Name]</h4>
+                  <h4 className="font-semibold text-[#fafafa] bg-[transparent]">Romit Jethwaney</h4>
                   <p className="text-muted-foreground text-sm">[Title, Company]</p>
                 </div>
               </div>
