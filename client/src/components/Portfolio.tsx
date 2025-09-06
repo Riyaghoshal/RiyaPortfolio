@@ -69,7 +69,7 @@ const Portfolio = () => {
                 </p>
                 <div className="border-t border-border pt-4">
                   <h4 className="font-semibold text-[#fafafa] bg-[transparent]">Romit Jethwaney</h4>
-                  <p className="text-muted-foreground text-sm">[Title, Company]</p>
+                  <p className="text-sm text-[#6b7280] bg-[transparent]">Founder - High Ticket Society™</p>
                 </div>
               </div>
               
