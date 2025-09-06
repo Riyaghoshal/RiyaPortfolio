@@ -63,9 +63,7 @@ const Portfolio = () => {
               {/* Testimonial Space 1 */}
               <div className="bg-gradient-to-br from-card to-secondary border-2 border-primary/20 rounded-xl p-8 text-center">
                 <div className="text-primary text-6xl mb-4">"</div>
-                <p className="text-lg text-card-foreground italic mb-6 min-h-[120px] flex items-center justify-center">
-                  [Your written testimonial will go here - Replace this text with your client's testimonial]
-                </p>
+                <p className="text-lg italic mb-6 min-h-[120px] flex items-center justify-center text-left text-[#fafafa] bg-[transparent]">Very few business owners actually understand the true power of email marketing. However, once you do, the nuances of actually executing it requires a specialised skillset. That's where Riya comes in. Her expertise shines in representing the client's voice into psychology based emails, specifically crafted to connect with the respective target audience. Plus, creating sequences, automations and segmentations that are fundamental to managing an efficient CRM. Highly recommended!</p>
                 <div className="border-t border-border pt-4">
                   <h4 className="font-semibold text-[#fafafa] bg-[transparent]">Romit Jethwaney</h4>
                   <p className="text-sm text-[#6b7280] bg-[transparent]">Founder - High Ticket Society™</p>
