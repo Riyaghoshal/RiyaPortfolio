@@ -120,11 +120,7 @@ const Portfolio = () => {
                 className="bg-card rounded-xl overflow-hidden border border-border card-hover glow-effect"
                 data-testid={`client-story-${index}`}
               >
-                <img 
-                  src={story.image} 
-                  alt={story.title}
-                  className="w-full h-48 object-cover" 
-                />
+                
                 <div className="p-6">
                   <h3 className="text-xl font-semibold mb-3 text-card-foreground">
                     {story.title}
