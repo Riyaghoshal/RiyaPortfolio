@@ -1,5 +1,5 @@
 import FadeInSection from "./FadeInSection";
-import { Mail, TrendingUp, Users } from "lucide-react";
+import { Mail, TrendingUp, Users, BarChart3 } from "lucide-react";
 
 const Services = () => {
   const scrollToContact = () => {
@@ -28,6 +28,11 @@ const Services = () => {
       icon: Users,
       title: "Lead Nurturing",
       description: "Build relationships with your prospects through strategic email campaigns that educate, engage, and convert."
+    },
+    {
+      icon: BarChart3,
+      title: "Performance Analytics",
+      description: "Leverage data-driven insights to track campaign performance and continuously improve your email marketing ROI."
     }
   ];
 
@@ -38,7 +43,7 @@ const Services = () => {
           <h2 className="text-4xl font-bold mb-12 text-center text-foreground" data-testid="services-title">
             Services
           </h2>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             {services.map((service, index) => (
               <div 
                 key={index}

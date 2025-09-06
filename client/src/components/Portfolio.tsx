@@ -57,7 +57,37 @@ const Portfolio = () => {
             Client Success Stories
           </h2>
           
-          {/* Testimonials */}
+          {/* Written Testimonials Section */}
+          <div className="mb-16">
+            <h3 className="text-2xl font-semibold mb-8 text-center text-foreground">Client Testimonials</h3>
+            <div className="grid md:grid-cols-2 gap-8 mb-8">
+              {/* Testimonial Space 1 */}
+              <div className="bg-gradient-to-br from-card to-secondary border-2 border-primary/20 rounded-xl p-8 text-center">
+                <div className="text-primary text-6xl mb-4">"</div>
+                <p className="text-lg text-card-foreground italic mb-6 min-h-[120px] flex items-center justify-center">
+                  [Your written testimonial will go here - Replace this text with your client's testimonial]
+                </p>
+                <div className="border-t border-border pt-4">
+                  <h4 className="font-semibold text-card-foreground">[Client Name]</h4>
+                  <p className="text-muted-foreground text-sm">[Title, Company]</p>
+                </div>
+              </div>
+              
+              {/* Testimonial Space 2 */}
+              <div className="bg-gradient-to-br from-card to-secondary border-2 border-primary/20 rounded-xl p-8 text-center">
+                <div className="text-primary text-6xl mb-4">"</div>
+                <p className="text-lg text-card-foreground italic mb-6 min-h-[120px] flex items-center justify-center">
+                  [Your second written testimonial will go here - Replace this text with your client's testimonial]
+                </p>
+                <div className="border-t border-border pt-4">
+                  <h4 className="font-semibold text-card-foreground">[Client Name]</h4>
+                  <p className="text-muted-foreground text-sm">[Title, Company]</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          {/* Previous Testimonials */}
           <div className="grid md:grid-cols-2 lg:grid-cols-2 gap-8 mb-16">
             {testimonials.map((testimonial, index) => (
               <div 
