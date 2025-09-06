@@ -73,9 +73,7 @@ const Portfolio = () => {
               {/* Testimonial Space 2 */}
               <div className="bg-gradient-to-br from-card to-secondary border-2 border-primary/20 rounded-xl p-8 text-center">
                 <div className="text-primary text-6xl mb-4">"</div>
-                <p className="text-lg text-card-foreground italic mb-6 min-h-[120px] flex items-center justify-center">
-                  [Your second written testimonial will go here - Replace this text with your client's testimonial]
-                </p>
+                <p className="text-lg italic mb-6 min-h-[120px] flex items-center justify-center text-left text-[#fafafa] bg-[transparent]">Riya is a dedicated professional with her expertise in Email Marketing Services. She's a team player and easily gets integrated with the existing team. She's very clear with the approach, exceeds kpi's set and most importantly writes Brilliant emails using the content provided leading to more CTA's from prospects. She actively learns about the company and makes sure to get the job done. Would highly recommend her for your companies email marketing services. Thank you for your valuable work.</p>
                 <div className="border-t border-border pt-4">
                   <h4 className="font-semibold text-card-foreground">[Client Name]</h4>
                   <p className="text-muted-foreground text-sm">[Title, Company]</p>
