@@ -30,7 +30,9 @@ const Hero = () => {
         </div>
         
         <div className="text-2xl md:text-3xl font-semibold mb-8 text-center" data-testid="hero-tagline">
-          <span className="text-foreground">I Help Businesses Convert, Not Just Collect Leads</span>
+          <span className="text-foreground">I Help Businesses </span>
+          <span className="text-primary">Convert</span>
+          <span className="text-foreground">, Not Just Collect Leads</span>
         </div>
         
         <button 

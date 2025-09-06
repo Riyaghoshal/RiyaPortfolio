@@ -54,13 +54,12 @@ const Portfolio = () => {
       <div className="max-w-6xl mx-auto">
         <FadeInSection>
           <h2 className="text-4xl font-bold mb-12 text-center text-foreground" data-testid="portfolio-title">
-            Client Success Stories
+            Client Testimonials
           </h2>
           
           {/* Written Testimonials Section */}
-          <div className="mb-16">
-            <h3 className="text-2xl font-semibold mb-8 text-center text-foreground">Client Testimonials</h3>
-            <div className="grid md:grid-cols-2 gap-8 mb-8">
+          <div className="mb-16 max-w-3xl mx-auto">
+            <div className="space-y-8">
               {/* Testimonial Space 1 */}
               <div className="bg-gradient-to-br from-card to-secondary border-2 border-primary/20 rounded-xl p-8 text-center">
                 <div className="text-primary text-6xl mb-4">"</div>
@@ -85,55 +84,6 @@ const Portfolio = () => {
                 </div>
               </div>
             </div>
-          </div>
-          
-          {/* Previous Testimonials */}
-          <div className="grid md:grid-cols-2 lg:grid-cols-2 gap-8 mb-16">
-            {testimonials.map((testimonial, index) => (
-              <div 
-                key={index}
-                className="testimonial-card rounded-xl p-6 card-hover glow-effect"
-                data-testid={`testimonial-${index}`}
-              >
-                <div className="flex items-center mb-4">
-                  <div className="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-primary-foreground font-bold text-lg">
-                    {testimonial.initial}
-                  </div>
-                  <div className="ml-4">
-                    <h4 className="font-semibold text-card-foreground">{testimonial.name}</h4>
-                    <p className="text-muted-foreground text-sm">{testimonial.position}</p>
-                  </div>
-                </div>
-                <p className="text-card-foreground italic mb-4">
-                  "{testimonial.quote}"
-                </p>
-                <div className="text-primary text-sm">★★★★★</div>
-              </div>
-            ))}
-          </div>
-
-          {/* Client Story Cards */}
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {clientStories.map((story, index) => (
-              <div 
-                key={index}
-                className="bg-card rounded-xl overflow-hidden border border-border card-hover glow-effect"
-                data-testid={`client-story-${index}`}
-              >
-                
-                <div className="p-6">
-                  <h3 className="text-xl font-semibold mb-3 text-card-foreground">
-                    {story.title}
-                  </h3>
-                  <p className="text-muted-foreground mb-4">
-                    {story.description}
-                  </p>
-                  <span className="text-primary font-semibold">
-                    {story.result}
-                  </span>
-                </div>
-              </div>
-            ))}
           </div>
         </FadeInSection>
       </div>
