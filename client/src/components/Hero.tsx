@@ -4,7 +4,7 @@ import Generated_Image_September_05__2025___6_03PM from "@assets/Generated Image
 
 const Hero = () => {
   const openCalendly = () => {
-    window.open('https://calendly.com/riya-ghoshal', '_blank');
+    window.open('https://calendly.com/riyaghoshal-support/30min', '_blank');
   };
 
   return (

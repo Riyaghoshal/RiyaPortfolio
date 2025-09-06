@@ -3,7 +3,7 @@ import { Mail, TrendingUp, Users, BarChart3 } from "lucide-react";
 
 const Services = () => {
   const openCalendly = () => {
-    window.open('https://calendly.com/riya-ghoshal', '_blank');
+    window.open('https://calendly.com/riyaghoshal-support/30min', '_blank');
   };
 
   const services = [
